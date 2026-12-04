@@ -34,6 +34,16 @@ xcodegen generate
 swift test --package-path CarsCore
 ```
 
+### Install on iPhone & iPad
+
+```bash
+# Build Release and install on both paired devices ("Brian's iPhone" and "iPad (61)")
+./scripts/install.sh
+
+# Or target a single device by name or UDID
+./scripts/install.sh "Brian's iPhone"
+```
+
 ### Build for iOS Simulator
 
 ```bash
