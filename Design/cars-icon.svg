@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="1024" height="1024">
+<!-- Cars app icon: Nightpass sibling aesthetic — deep navy night, warm cream vehicle silhouette, amber highway arc & headlights. -->
+<rect width="200" height="200" fill="#151C38"/>
+
+<!-- Subtle night sky stars matching Nightpass -->
+<g fill="#F2EFE6" fill-opacity="0.45">
+  <circle cx="38" cy="46" r="2"/>
+  <circle cx="88" cy="34" r="1.8"/>
+  <circle cx="152" cy="42" r="2.2"/>
+  <circle cx="166" cy="72" r="1.5"/>
+  <circle cx="48" cy="76" r="1.5"/>
+</g>
+
+<!-- Subtle horizon road arc -->
+<path d="M 18 152 Q 100 132 182 152" fill="none" stroke="#2A3566" stroke-width="3" stroke-linecap="round"/>
+
+<!-- Warm amber road sweep / speed arc -->
+<path d="M 28 164 Q 104 146 176 160" fill="none" stroke="#FFB84D" stroke-width="4" stroke-linecap="round"/>
+<path d="M 62 174 Q 104 166 144 172" fill="none" stroke="#FFB84D" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+
+<!-- Headlight beam cone -->
+<path d="M 156 116 L 188 106 L 188 134 L 156 126 Z" fill="#FFB84D" fill-opacity="0.22"/>
+
+<!-- Crisp geometric touring car silhouette in Nightpass cream -->
+<path d="M 38 128
+         L 38 112
+         Q 38 104 48 102
+         L 66 98
+         L 82 78
+         Q 88 72 98 72
+         L 124 72
+         Q 134 72 140 80
+         L 154 98
+         L 162 102
+         Q 168 105 168 113
+         L 168 128
+         Q 168 134 162 134
+         L 148 134
+         A 15 15 0 0 0 118 134
+         L 82 134
+         A 15 15 0 0 0 52 134
+         L 44 134
+         Q 38 134 38 128 Z"
+      fill="#F2EFE6"/>
+
+<!-- Cabin windows cut in deep navy -->
+<path d="M 74 98 L 87 82 Q 91 79 97 79 L 106 79 L 106 98 Z" fill="#151C38"/>
+<path d="M 112 79 L 123 79 Q 129 79 133 83 L 145 98 L 112 98 Z" fill="#151C38"/>
+
+<!-- Amber headlight & tail accent -->
+<rect x="155" y="108" width="12" height="7" rx="3.5" fill="#FFB84D"/>
+<rect x="38" y="110" width="8" height="6" rx="2.5" fill="#FF6B6B"/>
+
+<!-- Wheels -->
+<circle cx="67" cy="134" r="12" fill="#0B1020" stroke="#F2EFE6" stroke-width="3.5"/>
+<circle cx="67" cy="134" r="4" fill="#FFB84D"/>
+<circle cx="133" cy="134" r="12" fill="#0B1020" stroke="#F2EFE6" stroke-width="3.5"/>
+<circle cx="133" cy="134" r="4" fill="#FFB84D"/>
+</svg>
